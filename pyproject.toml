@@ -1,0 +1,17 @@
+[project]
+name = "latexcalc"
+version = "0.1.0"
+description = "Evaluate LaTeX math expressions from the terminal"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "sympy",
+    "antlr4-python3-runtime==4.11.0",
+]
+
+[project.scripts]
+latexcalc = "latexcalc:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
